@@ -17,49 +17,20 @@ It follows a clear experimental pipeline — from data preparation to visualizat
 ---
 
 ## 📁 Project Structure
-📦 CNN-Optimizer-Comparison
+```text
+CNN-Optimizer-Comparison/
 │
-├── 📂 dataset/
-│   └── 📂 sports/
-│       ├── 📂 train/
-│       │   ├── 📂 basketball/   (20-30 images)
-│       │   ├── 📂 football/     (20-30 images)
-│       │   ├── 📂 tennis/       (20-30 images)
-│       │   ├── 📂 baseball/     (20-30 images)
-│       │   └── 📂 volleyball/   (20-30 images)
-│       │
-│       ├── 📂 test/
-│       │   ├── 📂 basketball/   (5-10 images)
-│       │   ├── 📂 football/
-│       │   ├── 📂 tennis/
-│       │   ├── 📂 baseball/
-│       │   └── 📂 volleyball/
-│       │
-│       └── 📂 valid/
-│           ├── 📂 basketball/   (5-10 images)
-│           ├── 📂 football/
-│           ├── 📂 tennis/
-│           ├── 📂 baseball/
-│           └── 📂 volleyball/
-│
-├── 📂 notebooks/
+├── dataset/
+├── notebooks/
 │   └── cnn_optimizer_comparison.ipynb
-│
-├── 📂 results/
+├── results/
 │   ├── accuracy_comparison.png
 │   ├── loss_comparison.png
-│   ├── confusion_matrix.png
 │   └── optimizer_results.csv
-│
-├── 📂 models/
-│   ├── cnn_adam.keras
-│   └── cnn_sgd.keras
-│
+├── models/
 ├── requirements.txt
-├── README.md
-├── .gitignore
-└── LICENSE
----
+└── README.md
+```
 
 ## 🚀 Key Features
 
