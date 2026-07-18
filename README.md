@@ -57,124 +57,138 @@ CNN-Optimizer-Comparison/
 ### Or locally (Python script version):
 ```bash
 python cnn_optimizer_comparison.py
+```
+# 📊 Key Findings
 
-📊 Key Findings
-Optimizer	Validation Accuracy	Training Time (s)	Convergence
-SGD	Moderate (slower)	Higher	Gradual
-Adam	Higher	Faster	Stable
-Summary
+| Optimizer | Validation Accuracy | Training Time | Convergence |
+|-----------|---------------------|---------------|-------------|
+| **SGD** | Moderate (Slower) | Higher | Gradual |
+| **Adam** | Higher | Faster | Stable |
 
-Adam achieves faster convergence and higher accuracy.
+## 📌 Summary
 
-SGD performs well with tuned hyperparameters but converges slower.
+- ✅ Adam achieves faster convergence and higher accuracy.
+- ✅ SGD performs well with tuned hyperparameters but converges more slowly.
+- ✅ Adam is preferred for general-purpose and research applications, while SGD provides stable training when properly tuned.
 
-Adam is preferred for general and research use; SGD suits production stability.
+---
 
-🧠 Methodology
-Dataset Loading & Preprocessing
+# 🧠 Methodology
 
-Automatically extracts ZIP files and detects class folders.
+## 📂 Dataset Loading & Preprocessing
 
-Applies normalization and augmentation (rotation, flips, zooms).
+- Automatically extracts ZIP datasets.
+- Detects class folders automatically.
+- Applies image normalization.
+- Performs data augmentation:
+  - Rotation
+  - Horizontal Flip
+  - Zoom
 
-Model Architecture
+## 🏗️ CNN Model Architecture
 
-Convolutional layers → BatchNorm → ReLU
+- Convolutional Layers
+- Batch Normalization
+- ReLU Activation
+- MaxPooling Layers
+- Dropout for Regularization
+- Fully Connected Dense Layers
+- Softmax Output Layer
 
-MaxPooling + Dropout for regularization
+## ⚙️ Training Configuration
 
-Dense + Softmax for classification
+| Parameter | Value |
+|-----------|-------|
+| Epochs | **5** |
+| Batch Size | **32** |
+| Validation Split | **20%** |
 
-Training Setup
+Both **SGD** and **Adam** optimizers are trained using the same CNN architecture and identical training configuration for a fair comparison.
 
-Same CNN trained twice (once with SGD, once with Adam)
+## 📈 Evaluation
 
-Epochs: 5
+- Accuracy Comparison
+- Loss Comparison
+- Training Time Measurement
+- CSV Result Generation
 
-Batch Size: 32
+---
 
-Validation Split: 0.2
-
-Evaluation
-
-Compares both optimizers using identical configurations.
-
-Saves accuracy/loss graphs and CSV summary.
-
-🖼️ Visualization Outputs
+# 🖼️ Visualization Outputs
 
 The notebook generates:
 
-Accuracy Curve: SGD vs Adam validation accuracy
+- 📈 Accuracy Comparison Curve
+- 📉 Loss Comparison Curve
+- 📊 Performance Comparison Chart
+- 📄 Optimizer Results CSV
 
-Loss Curve: SGD vs Adam validation loss
+All generated files are saved inside the **results/** directory.
 
-Performance Bar Chart: Accuracy & training time
+---
 
-Result CSV: Consolidated metrics summary
+# 🧰 Technical Details
 
-All generated files are saved inside the results/ directory.
+## Optimizers
 
-🧰 Technical Details
-Optimizers
+### SGD
+- Learning Rate: **0.01**
+- Momentum: **0.9**
 
-SGD: learning_rate = 0.01, momentum = 0.9
+### Adam
+- Learning Rate: **0.001**
 
-Adam: learning_rate = 0.001
+## Dataset
 
-Dataset
+- **Sports Classification Dataset** (Kaggle)
+- Automatically organized into training, validation, and testing directories.
 
-Custom uploaded dataset or CIFAR-10 fallback.
+## Model Summary
 
-Automatically split into training and validation sets.
+- Input Shape: **64 × 64 × 3**
+- Three Convolutional Blocks
+- MaxPooling Layers
+- Dropout Layers
+- Dense Fully Connected Layers
+- Softmax Output Layer
 
-Model Summary
+---
 
-Input shape: 64×64×3 (adjustable)
+# 🎓 Educational Value
 
-Layers: 3× Conv2D blocks + Pooling + Dropout
+This project demonstrates:
 
-Output: Dense layers for classification
+- CNN image classification
+- Optimizer comparison (SGD vs Adam)
+- Performance evaluation
+- Deep learning experimentation using TensorFlow/Keras
+- Visualization of training metrics
 
-🎓 Educational Value
+---
 
-This project is ideal for:
+# 🔮 Future Enhancements
 
-Understanding optimizer behavior in CNNs.
+- Add RMSProp, AdamW, and AdaGrad optimizers.
+- Implement Learning Rate Scheduling.
+- Integrate Transfer Learning models (ResNet, VGG16, EfficientNet).
+- Evaluate on larger benchmark datasets.
 
-Learning experimental comparison methods.
+---
 
-Practicing Colab-based deep learning workflows.
+# 🧾 Dependencies
 
-Visualizing optimizer convergence and stability.
+- TensorFlow / Keras
+- NumPy
+- Pandas
+- Matplotlib
+- Scikit-learn
 
-🔮 Future Enhancements
+> **Note:** When using Google Colab, most dependencies are pre-installed.
 
-Compare more optimizers (RMSProp, AdamW, AdaGrad).
+---
 
-Add learning rate schedulers.
+# 🪪 License
 
-Integrate transfer learning models (ResNet, VGG).
+This project is licensed under the **MIT License**.
 
-Evaluate larger datasets like ImageNet or custom datasets.
-
-🧾 Dependencies
-
-TensorFlow / Keras
-
-NumPy
-
-Pandas
-
-Matplotlib
-
-Seaborn
-
-Scikit-learn
-
-🧩 All dependencies install automatically when using Google Colab.
-
-🪪 License
-
-This project is open-source and available under the MIT License —
-free to use, modify, and distribute with proper credit.
+You are free to **use, modify, and distribute** this project with proper attribution.
