@@ -17,15 +17,48 @@ It follows a clear experimental pipeline — from data preparation to visualizat
 ---
 
 ## 📁 Project Structure
-📦 CNN Optimizer Comparison
-├── dataset/ # Your image dataset (auto-detected)
-├── cnn_optimizer_comparison.ipynb # Main Colab notebook
-├── results/ # Generated graphs and results
-│ ├── accuracy_comparison.png
-│ ├── loss_comparison.png
-│ └── optimizer_results.csv
-└── README.md # Project documentation
-
+📦 CNN-Optimizer-Comparison
+│
+├── 📂 dataset/
+│   └── 📂 sports/
+│       ├── 📂 train/
+│       │   ├── 📂 basketball/   (20-30 images)
+│       │   ├── 📂 football/     (20-30 images)
+│       │   ├── 📂 tennis/       (20-30 images)
+│       │   ├── 📂 baseball/     (20-30 images)
+│       │   └── 📂 volleyball/   (20-30 images)
+│       │
+│       ├── 📂 test/
+│       │   ├── 📂 basketball/   (5-10 images)
+│       │   ├── 📂 football/
+│       │   ├── 📂 tennis/
+│       │   ├── 📂 baseball/
+│       │   └── 📂 volleyball/
+│       │
+│       └── 📂 valid/
+│           ├── 📂 basketball/   (5-10 images)
+│           ├── 📂 football/
+│           ├── 📂 tennis/
+│           ├── 📂 baseball/
+│           └── 📂 volleyball/
+│
+├── 📂 notebooks/
+│   └── cnn_optimizer_comparison.ipynb
+│
+├── 📂 results/
+│   ├── accuracy_comparison.png
+│   ├── loss_comparison.png
+│   ├── confusion_matrix.png
+│   └── optimizer_results.csv
+│
+├── 📂 models/
+│   ├── cnn_adam.keras
+│   └── cnn_sgd.keras
+│
+├── requirements.txt
+├── README.md
+├── .gitignore
+└── LICENSE
 ---
 
 ## 🚀 Key Features
